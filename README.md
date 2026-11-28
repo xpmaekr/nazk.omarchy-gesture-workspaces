@@ -21,7 +21,7 @@ lets you change it without editing files:
 ## Install
 
 ```bash
-omarchy plugin add https://github.com/nazk/omarchy-gesture-workspaces --enable
+omarchy plugin add https://github.com/xpmaekr/nazk.omarchy-gesture-workspaces --enable
 ```
 
 Then remove any manual workspace gesture from `~/.config/hypr/input.lua`, so the
