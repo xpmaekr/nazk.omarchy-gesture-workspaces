@@ -4,6 +4,8 @@
   "name": "Gesture Workspaces",
   "version": "1.0.0",
   "author": "xpmaekr",
+  "license": "MIT",
+  "repository": "https://github.com/xpmaekr/nazk.omarchy-gesture-workspaces",
   "description": "Switch workspaces with a three- or four-finger touchpad swipe, using the same animation as the keyboard shortcuts.",
   "kinds": [
     "bar-widget"

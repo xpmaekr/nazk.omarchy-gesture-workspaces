@@ -1,3 +1,6 @@
+<!-- TODO: place a 5–10 s demo GIF here, at the very top:
+![Gesture Workspaces demo](assets/demo.gif)
+-->
 # Gesture Workspaces
 
 Switch workspaces on an [Omarchy](https://omarchy.org/) desktop with a
