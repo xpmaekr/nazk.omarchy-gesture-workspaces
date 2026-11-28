@@ -1,0 +1,23 @@
+{
+  "panel.title": "ท่าทางสลับพื้นที่ทำงาน",
+  "panel.status.on": "ปัดด้วย %1 นิ้ว · %2",
+  "panel.status.off": "ปิด",
+  "panel.enable": "เปิดใช้การสลับด้วยการปัด",
+  "panel.disable": "ปิดใช้การสลับด้วยการปัด",
+  "panel.enabled.label": "การสลับด้วยการปัด",
+  "panel.enabled.description": "สลับพื้นที่ทำงานโดยปัดบนทัชแพด",
+  "panel.fingers.header": "นิ้ว",
+  "panel.mode.header": "ภาพเคลื่อนไหว",
+  "panel.mode.keys": "คีย์บอร์ด",
+  "panel.mode.follow": "ตามนิ้ว",
+  "panel.mode.hint": "โหมดคีย์บอร์ดสลับพื้นที่ทำงานเหมือนปุ่มลัด ส่วนโหมด“ตามนิ้ว”จะลากพื้นที่ทำงานตามการปัดและใช้แถบเลื่อนความไว",
+  "panel.invert.label": "กลับทิศทาง",
+  "panel.invert.description": "ปัดไปทางซ้ายจะไปพื้นที่ทำงานก่อนหน้า",
+  "panel.sensitivity.label": "ความไว",
+  "panel.sensitivity.hint": "ใช้เฉพาะในโหมด“ตามนิ้ว”",
+  "panel.sensitivity.1": "นุ่มนวล",
+  "panel.sensitivity.2": "เบา",
+  "panel.sensitivity.3": "สมดุล",
+  "panel.sensitivity.4": "ไว",
+  "panel.sensitivity.5": "เบามาก"
+}

@@ -1,0 +1,23 @@
+{
+  "panel.title": "מחוות שולחנות עבודה",
+  "panel.status.on": "החלקה עם %1 אצבעות · %2",
+  "panel.status.off": "כבוי",
+  "panel.enable": "הפעלת מעבר בהחלקה",
+  "panel.disable": "כיבוי מעבר בהחלקה",
+  "panel.enabled.label": "מעבר בהחלקה",
+  "panel.enabled.description": "החלף שולחנות עבודה בהחלקה על לוח המגע",
+  "panel.fingers.header": "אצבעות",
+  "panel.mode.header": "הנפשה",
+  "panel.mode.keys": "מקלדת",
+  "panel.mode.follow": "עקוב אחר האצבע",
+  "panel.mode.hint": "מצב מקלדת מחליף שולחן עבודה בדיוק כמו קיצורי המקלדת. ”עקוב אחר האצבע“ גורר את שולחן העבודה עם ההחלקה ומשתמש במחוון הרגישות.",
+  "panel.invert.label": "היפוך כיוון",
+  "panel.invert.description": "החלקה שמאלה עוברת לשולחן העבודה הקודם",
+  "panel.sensitivity.label": "רגישות",
+  "panel.sensitivity.hint": "בשימוש רק במצב ”עקוב אחר האצבע“.",
+  "panel.sensitivity.1": "עדין",
+  "panel.sensitivity.2": "קל",
+  "panel.sensitivity.3": "מאוזן",
+  "panel.sensitivity.4": "מהיר",
+  "panel.sensitivity.5": "קל מאוד"
+}

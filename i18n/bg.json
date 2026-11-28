@@ -1,0 +1,23 @@
+{
+  "panel.title": "Жестове за работни плотове",
+  "panel.status.on": "Плъзгане с %1 пръста · %2",
+  "panel.status.off": "Изключено",
+  "panel.enable": "Включване на превключването с плъзгане",
+  "panel.disable": "Изключване на превключването с плъзгане",
+  "panel.enabled.label": "Превключване с плъзгане",
+  "panel.enabled.description": "Сменяйте работните плотове с плъзгане по тъчпада",
+  "panel.fingers.header": "Пръсти",
+  "panel.mode.header": "Анимация",
+  "panel.mode.keys": "Клавиатура",
+  "panel.mode.follow": "След пръста",
+  "panel.mode.hint": "Режимът Клавиатура превключва плотовете както клавишните комбинации. „След пръста“ влачи плота заедно с плъзгането и използва плъзгача за чувствителност.",
+  "panel.invert.label": "Обръщане на посоката",
+  "panel.invert.description": "Плъзгане наляво води към предишния плот",
+  "panel.sensitivity.label": "Чувствителност",
+  "panel.sensitivity.hint": "Използва се само в режим „След пръста“.",
+  "panel.sensitivity.1": "Нежно",
+  "panel.sensitivity.2": "Леко",
+  "panel.sensitivity.3": "Балансирано",
+  "panel.sensitivity.4": "Бързо",
+  "panel.sensitivity.5": "Перце"
+}

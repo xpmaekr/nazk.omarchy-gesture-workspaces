@@ -1,0 +1,23 @@
+{
+  "panel.title": "Bendingar fyrir vinnusvæði",
+  "panel.status.on": "Strjúk með %1 fingrum · %2",
+  "panel.status.off": "Slökkt",
+  "panel.enable": "Virkja skiptingu með stroki",
+  "panel.disable": "Gera skiptingu með stroki óvirka",
+  "panel.enabled.label": "Skipting með stroki",
+  "panel.enabled.description": "Skiptu um vinnusvæði með stroki á snertifletinum",
+  "panel.fingers.header": "Fingur",
+  "panel.mode.header": "Hreyfimynd",
+  "panel.mode.keys": "Lyklaborð",
+  "panel.mode.follow": "Fylgja fingri",
+  "panel.mode.hint": "Lyklaborðshamurinn skiptir um vinnusvæði eins og flýtivísarnir. „Fylgja fingri“ dreg vinnusvæðið með strokinu og notar næmnisstillinguna.",
+  "panel.invert.label": "Viðsnúa stefnu",
+  "panel.invert.description": "Strok til vinstri fer á fyrra vinnusvæði",
+  "panel.sensitivity.label": "Næmni",
+  "panel.sensitivity.hint": "Notað aðeins í hamnum „Fylgja fingri“.",
+  "panel.sensitivity.1": "Mjúkt",
+  "panel.sensitivity.2": "Létt",
+  "panel.sensitivity.3": "Jafnvægi",
+  "panel.sensitivity.4": "Hratt",
+  "panel.sensitivity.5": "Fjöðrlétt"
+}

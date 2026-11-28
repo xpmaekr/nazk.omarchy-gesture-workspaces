@@ -1,0 +1,23 @@
+{
+  "panel.title": "Cử chỉ vùng làm việc",
+  "panel.status.on": "Vuốt %1 ngón tay · %2",
+  "panel.status.off": "Tắt",
+  "panel.enable": "Bật chuyển bằng cử chỉ vuốt",
+  "panel.disable": "Tắt chuyển bằng cử chỉ vuốt",
+  "panel.enabled.label": "Chuyển bằng cử chỉ vuốt",
+  "panel.enabled.description": "Chuyển vùng làm việc bằng cách vuốt trên bàn di chuột",
+  "panel.fingers.header": "Ngón tay",
+  "panel.mode.header": "Hoạt ảnh",
+  "panel.mode.keys": "Bàn phím",
+  "panel.mode.follow": "Theo ngón tay",
+  "panel.mode.hint": "Chế độ Bàn phím chuyển vùng làm việc như các phím tắt. “Theo ngón tay” kéo vùng làm việc theo cử chỉ vuốt và dùng thanh trượt độ nhạy.",
+  "panel.invert.label": "Đảo chiều",
+  "panel.invert.description": "Vuốt sang trái chuyển đến vùng làm việc trước",
+  "panel.sensitivity.label": "Độ nhạy",
+  "panel.sensitivity.hint": "Chỉ dùng trong chế độ “Theo ngón tay”.",
+  "panel.sensitivity.1": "Nhẹ nhàng",
+  "panel.sensitivity.2": "Khẽ",
+  "panel.sensitivity.3": "Cân bằng",
+  "panel.sensitivity.4": "Nhanh",
+  "panel.sensitivity.5": "Lông vũ"
+}

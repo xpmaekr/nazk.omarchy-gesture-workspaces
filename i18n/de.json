@@ -1,0 +1,23 @@
+{
+  "panel.title": "Gesten-Arbeitsflächen",
+  "panel.status.on": "%1-Finger-Wisch · %2",
+  "panel.status.off": "Aus",
+  "panel.enable": "Wischwechsel aktivieren",
+  "panel.disable": "Wischwechsel deaktivieren",
+  "panel.enabled.label": "Wischwechsel",
+  "panel.enabled.description": "Arbeitsflächen mit einer Touchpad-Wischbewegung wechseln",
+  "panel.fingers.header": "Finger",
+  "panel.mode.header": "Animation",
+  "panel.mode.keys": "Tastatur",
+  "panel.mode.follow": "Finger folgen",
+  "panel.mode.hint": "Der Tastatur-Modus wechselt die Arbeitsfläche genau wie die Tastenkürzel. „Finger folgen“ zieht die Arbeitsfläche mit der Wischbewegung mit und verwendet den Empfindlichkeitsregler.",
+  "panel.invert.label": "Richtung umkehren",
+  "panel.invert.description": "Wisch nach links wechselt zur vorherigen Arbeitsfläche",
+  "panel.sensitivity.label": "Empfindlichkeit",
+  "panel.sensitivity.hint": "Nur im Modus „Finger folgen“.",
+  "panel.sensitivity.1": "Sanft",
+  "panel.sensitivity.2": "Leicht",
+  "panel.sensitivity.3": "Ausgewogen",
+  "panel.sensitivity.4": "Schnell",
+  "panel.sensitivity.5": "Federleicht"
+}

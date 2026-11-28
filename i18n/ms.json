@@ -1,0 +1,23 @@
+{
+  "panel.title": "Gestur Ruang Kerja",
+  "panel.status.on": "Leret %1 jari · %2",
+  "panel.status.off": "Mati",
+  "panel.enable": "Dayakan pertukaran dengan leretan",
+  "panel.disable": "Lumpuhkan pertukaran dengan leretan",
+  "panel.enabled.label": "Pertukaran dengan leretan",
+  "panel.enabled.description": "Tukar ruang kerja dengan meleret pada pad sentuh",
+  "panel.fingers.header": "Jari",
+  "panel.mode.header": "Animasi",
+  "panel.mode.keys": "Papan kekunci",
+  "panel.mode.follow": "Ikut jari",
+  "panel.mode.hint": "Mod Papan kekunci menukar ruang kerja seperti pintasan papan kekunci. “Ikut jari” menyeret ruang kerja bersama leretan dan menggunakan peluncur kepekaan.",
+  "panel.invert.label": "Balikkan arah",
+  "panel.invert.description": "Leret ke kiri pergi ke ruang kerja sebelumnya",
+  "panel.sensitivity.label": "Kepekaan",
+  "panel.sensitivity.hint": "Hanya digunakan dalam mod “Ikut jari”.",
+  "panel.sensitivity.1": "Lembut",
+  "panel.sensitivity.2": "Ringan",
+  "panel.sensitivity.3": "Seimbang",
+  "panel.sensitivity.4": "Cepat",
+  "panel.sensitivity.5": "Sangat ringan"
+}

@@ -1,0 +1,23 @@
+{
+  "panel.title": "手势切换工作区",
+  "panel.status.on": "%1 指轻扫 · %2",
+  "panel.status.off": "已关闭",
+  "panel.enable": "启用轻扫切换",
+  "panel.disable": "停用轻扫切换",
+  "panel.enabled.label": "轻扫切换",
+  "panel.enabled.description": "在触摸板上轻扫即可切换工作区",
+  "panel.fingers.header": "手指数",
+  "panel.mode.header": "动画",
+  "panel.mode.keys": "键盘",
+  "panel.mode.follow": "跟随手指",
+  "panel.mode.hint": "“键盘”模式与键盘快捷键以同样方式切换工作区。“跟随手指”模式让工作区跟着轻扫拖动，并使用灵敏度滑块。",
+  "panel.invert.label": "反转方向",
+  "panel.invert.description": "向左轻扫切换到上一个工作区",
+  "panel.sensitivity.label": "灵敏度",
+  "panel.sensitivity.hint": "仅在“跟随手指”模式下使用。",
+  "panel.sensitivity.1": "轻柔",
+  "panel.sensitivity.2": "轻快",
+  "panel.sensitivity.3": "均衡",
+  "panel.sensitivity.4": "迅速",
+  "panel.sensitivity.5": "极轻"
+}

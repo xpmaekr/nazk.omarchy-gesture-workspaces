@@ -1,0 +1,23 @@
+{
+  "panel.title": "Çalışma Alanı Kaydırma",
+  "panel.status.on": "%1 parmak kaydırma · %2",
+  "panel.status.off": "Kapalı",
+  "panel.enable": "Kaydırmalı geçişi aç",
+  "panel.disable": "Kaydırmalı geçişi kapat",
+  "panel.enabled.label": "Kaydırmalı geçiş",
+  "panel.enabled.description": "Dokunmatik yüzeyde kaydırarak çalışma alanı değiştir",
+  "panel.fingers.header": "Parmaklar",
+  "panel.mode.header": "Animasyon",
+  "panel.mode.keys": "Klavye",
+  "panel.mode.follow": "Parmağı izle",
+  "panel.mode.hint": "Klavye modu çalışma alanını klavye kısayolları gibi değiştirir. “Parmağı izle” modu çalışma alanını kaydırmayla sürükler ve hassasiyet kaydırıcısını kullanır.",
+  "panel.invert.label": "Yönü ters çevir",
+  "panel.invert.description": "Sola kaydırmak önceki çalışma alanına gider",
+  "panel.sensitivity.label": "Hassasiyet",
+  "panel.sensitivity.hint": "Yalnızca “Parmağı izle” modunda kullanılır.",
+  "panel.sensitivity.1": "Yumuşak",
+  "panel.sensitivity.2": "Hafif",
+  "panel.sensitivity.3": "Dengeli",
+  "panel.sensitivity.4": "Hızlı",
+  "panel.sensitivity.5": "Tüy"
+}

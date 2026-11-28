@@ -1,0 +1,23 @@
+{
+  "panel.title": "Gesturi pentru spațiile de lucru",
+  "panel.status.on": "Glisare cu %1 degete · %2",
+  "panel.status.off": "Oprit",
+  "panel.enable": "Activează comutarea prin glisare",
+  "panel.disable": "Dezactivează comutarea prin glisare",
+  "panel.enabled.label": "Comutare prin glisare",
+  "panel.enabled.description": "Schimbă spațiile de lucru glisând pe touchpad",
+  "panel.fingers.header": "Degete",
+  "panel.mode.header": "Animație",
+  "panel.mode.keys": "Tastatură",
+  "panel.mode.follow": "Urmărește degetul",
+  "panel.mode.hint": "Modul Tastatură schimbă spațiul de lucru la fel ca scurtăturile de la tastatură. „Urmărește degetul” trage spațiul de lucru odată cu glisarea și folosește cursorul de sensibilitate.",
+  "panel.invert.label": "Inversează direcția",
+  "panel.invert.description": "Glisarea spre stânga merge la spațiul de lucru anterior",
+  "panel.sensitivity.label": "Sensibilitate",
+  "panel.sensitivity.hint": "Folosită doar în modul „Urmărește degetul”.",
+  "panel.sensitivity.1": "Blând",
+  "panel.sensitivity.2": "Ușor",
+  "panel.sensitivity.3": "Echilibrat",
+  "panel.sensitivity.4": "Rapid",
+  "panel.sensitivity.5": "Peniță"
+}

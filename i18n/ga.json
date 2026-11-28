@@ -1,0 +1,23 @@
+{
+  "panel.title": "Gothaí Spásanna Oibre",
+  "panel.status.on": "Sleamhnú le %1 mhéar · %2",
+  "panel.status.off": "Múchta",
+  "panel.enable": "Cumasaigh athrú le sleamhnú",
+  "panel.disable": "Díchumasaigh athrú le sleamhnú",
+  "panel.enabled.label": "Athrú le sleamhnú",
+  "panel.enabled.description": "Athraigh spásanna oibre le sleamhnú ar an bpad tadhaill",
+  "panel.fingers.header": "Méara",
+  "panel.mode.header": "Beochan",
+  "panel.mode.keys": "Méarchlár",
+  "panel.mode.follow": "Lean an mhéar",
+  "panel.mode.hint": "Athraíonn an mód Méarchláir an spás oibre mar a dhéanann na haicearraí. Tiomáineann “Lean an mhéar” an spás oibre leis an sleamhnú agus úsáideann sé an sleamhnán íogaireachta.",
+  "panel.invert.label": "Cas an treo",
+  "panel.invert.description": "Téann sleamhnú ar chlé go dtí an spás oibre roimhe seo",
+  "panel.sensitivity.label": "Íogaireacht",
+  "panel.sensitivity.hint": "Úsáidtear é sa mhód “Lean an mhéar” amháin.",
+  "panel.sensitivity.1": "Bog",
+  "panel.sensitivity.2": "Éadrom",
+  "panel.sensitivity.3": "Cothrom",
+  "panel.sensitivity.4": "Tapa",
+  "panel.sensitivity.5": "An-éadrom"
+}

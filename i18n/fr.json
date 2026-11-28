@@ -1,0 +1,23 @@
+{
+  "panel.title": "Bureaux gestuels",
+  "panel.status.on": "Glissement à %1 doigts · %2",
+  "panel.status.off": "Désactivé",
+  "panel.enable": "Activer le changement par glissement",
+  "panel.disable": "Désactiver le changement par glissement",
+  "panel.enabled.label": "Changement par glissement",
+  "panel.enabled.description": "Changer de bureau en glissant sur le pavé tactile",
+  "panel.fingers.header": "Doigts",
+  "panel.mode.header": "Animation",
+  "panel.mode.keys": "Clavier",
+  "panel.mode.follow": "Suivre le doigt",
+  "panel.mode.hint": "Le mode Clavier change de bureau comme les raccourcis clavier. « Suivre le doigt » déplace le bureau avec le glissement et utilise le curseur de sensibilité.",
+  "panel.invert.label": "Inverser la direction",
+  "panel.invert.description": "Un glissement vers la gauche va au bureau précédent",
+  "panel.sensitivity.label": "Sensibilité",
+  "panel.sensitivity.hint": "Utilisé uniquement en mode « Suivre le doigt ».",
+  "panel.sensitivity.1": "Doux",
+  "panel.sensitivity.2": "Léger",
+  "panel.sensitivity.3": "Équilibré",
+  "panel.sensitivity.4": "Rapide",
+  "panel.sensitivity.5": "Plume"
+}

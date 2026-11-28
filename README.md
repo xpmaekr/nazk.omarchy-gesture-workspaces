@@ -58,6 +58,11 @@ Settings live in `~/.config/omarchy/shell.json` under the widget's entry, so the
 survive restarts and plugin updates. The generated file contains only literals
 the widget produced; nothing read from the system is interpolated into it.
 
+## Languages
+
+The panel follows the shell language under Setup > Language: all 50 Omarchy
+languages ship as flat catalogs in `i18n/` and switch live, no restart needed.
+
 ## Uninstall
 
 ```bash

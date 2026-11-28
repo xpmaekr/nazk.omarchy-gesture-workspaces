@@ -1,0 +1,23 @@
+{
+  "panel.title": "Darbvirsmu žesti",
+  "panel.status.on": "Velkot ar %1 pirkstiem · %2",
+  "panel.status.off": "Izslēgts",
+  "panel.enable": "Ieslēgt pārslēgšanu ar vilkšanu",
+  "panel.disable": "Izslēgt pārslēgšanu ar vilkšanu",
+  "panel.enabled.label": "Pārslēgšana ar vilkšanu",
+  "panel.enabled.description": "Pārslēdz darbvirsmas, velkot pa skārienpaldu",
+  "panel.fingers.header": "Pirksti",
+  "panel.mode.header": "Animācija",
+  "panel.mode.keys": "Tastatūra",
+  "panel.mode.follow": "Sekot pirkstam",
+  "panel.mode.hint": "Tastatūras režīms pārslēdz darbvirsu tāpat kā ātrtaustiņi. „Sekot pirkstam” velk darbvirsu līdzi vilkšanai un izmanto jutīguma slīdni.",
+  "panel.invert.label": "Mainīt virzienu",
+  "panel.invert.description": "Vilkšana pa kreisi pāriet uz iepriekšējo darbvirsu",
+  "panel.sensitivity.label": "Jutīgums",
+  "panel.sensitivity.hint": "Tiek izmantots tikai režīmā „Sekot pirkstam”.",
+  "panel.sensitivity.1": "Maigi",
+  "panel.sensitivity.2": "Viegli",
+  "panel.sensitivity.3": "Līdzsvaroti",
+  "panel.sensitivity.4": "Ātri",
+  "panel.sensitivity.5": "Spalvas"
+}

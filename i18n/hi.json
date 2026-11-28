@@ -1,0 +1,23 @@
+{
+  "panel.title": "वर्कस्पेस जेस्चर",
+  "panel.status.on": "%1 उंगलियों का स्वाइप · %2",
+  "panel.status.off": "बंद",
+  "panel.enable": "स्वाइप से बदलना चालू करें",
+  "panel.disable": "स्वाइप से बदलना बंद करें",
+  "panel.enabled.label": "स्वाइप से बदलना",
+  "panel.enabled.description": "टचपैड पर स्वाइप करके वर्कस्पेस बदलें",
+  "panel.fingers.header": "उंगलियाँ",
+  "panel.mode.header": "एनिमेशन",
+  "panel.mode.keys": "कीबोर्ड",
+  "panel.mode.follow": "उंगली के साथ",
+  "panel.mode.hint": "कीबोर्ड मोड वर्कस्पेस को कीबोर्ड शॉर्टकट की तरह बदलता है। “उंगली के साथ” मोड स्वाइप के साथ वर्कस्पेस को खींचता है और संवेदनशीलता स्लाइडर का उपयोग करता है।",
+  "panel.invert.label": "दिशा उलटें",
+  "panel.invert.description": "बाएुँ स्वाइप करने पर पिछला वर्कस्पेस खुलता है",
+  "panel.sensitivity.label": "संवेदनशीलता",
+  "panel.sensitivity.hint": "केवल “उंगली के साथ” मोड में उपयोग होता है।",
+  "panel.sensitivity.1": "धीमा",
+  "panel.sensitivity.2": "हल्का",
+  "panel.sensitivity.3": "संतुलित",
+  "panel.sensitivity.4": "तेज़",
+  "panel.sensitivity.5": "बहुत हल्का"
+}

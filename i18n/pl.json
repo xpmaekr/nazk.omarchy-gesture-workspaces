@@ -1,0 +1,23 @@
+{
+  "panel.title": "Gesty pulpitu",
+  "panel.status.on": "Przesunięcie %1 palcami · %2",
+  "panel.status.off": "Wyłączone",
+  "panel.enable": "Włącz przełączanie przesunięciem",
+  "panel.disable": "Wyłącz przełączanie przesunięciem",
+  "panel.enabled.label": "Przełączanie przesunięciem",
+  "panel.enabled.description": "Zmieniaj pulpity przesuwając po gładziku",
+  "panel.fingers.header": "Palce",
+  "panel.mode.header": "Animacja",
+  "panel.mode.keys": "Klawiatura",
+  "panel.mode.follow": "Za palcem",
+  "panel.mode.hint": "Tryb Klawiatura przełącza pulpity tak samo jak skróty klawiszowe. „Za palcem” przeciąga pulpit razem z przesunięciem i używa suwaka czułości.",
+  "panel.invert.label": "Odwróć kierunek",
+  "panel.invert.description": "Przesunięcie w lewo przechodzi do poprzedniego pulpitu",
+  "panel.sensitivity.label": "Czułość",
+  "panel.sensitivity.hint": "Używane tylko w trybie „Za palcem”.",
+  "panel.sensitivity.1": "Łagodnie",
+  "panel.sensitivity.2": "Lekko",
+  "panel.sensitivity.3": "Wyważone",
+  "panel.sensitivity.4": "Szybko",
+  "panel.sensitivity.5": "Piórko"
+}

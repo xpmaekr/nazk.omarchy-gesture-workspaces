@@ -1,0 +1,23 @@
+{
+  "panel.title": "Áreas de trabalho por gesto",
+  "panel.status.on": "Deslize com %1 dedos · %2",
+  "panel.status.off": "Desligado",
+  "panel.enable": "Ativar troca por deslize",
+  "panel.disable": "Desativar troca por deslize",
+  "panel.enabled.label": "Troca por deslize",
+  "panel.enabled.description": "Mudar de área de trabalho deslizando no touchpad",
+  "panel.fingers.header": "Dedos",
+  "panel.mode.header": "Animação",
+  "panel.mode.keys": "Teclado",
+  "panel.mode.follow": "Seguir o dedo",
+  "panel.mode.hint": "O modo Teclado muda de área de trabalho igual aos atalhos do teclado. “Seguir o dedo” arrasta a área de trabalho junto com o deslize e usa o controle de sensibilidade.",
+  "panel.invert.label": "Inverter direção",
+  "panel.invert.description": "Deslizar para a esquerda vai para a área de trabalho anterior",
+  "panel.sensitivity.label": "Sensibilidade",
+  "panel.sensitivity.hint": "Usado só no modo “Seguir o dedo”.",
+  "panel.sensitivity.1": "Suave",
+  "panel.sensitivity.2": "Leve",
+  "panel.sensitivity.3": "Equilibrado",
+  "panel.sensitivity.4": "Rápido",
+  "panel.sensitivity.5": "Pena"
+}

@@ -1,0 +1,23 @@
+{
+  "panel.title": "Gestos d'espais de treball",
+  "panel.status.on": "Lliscada amb %1 dits · %2",
+  "panel.status.off": "Desactivat",
+  "panel.enable": "Activa la commutació per lliscada",
+  "panel.disable": "Desactiva la commutació per lliscada",
+  "panel.enabled.label": "Commutació per lliscada",
+  "panel.enabled.description": "Canvia d'espai de treball lliscant al ratolí tàctil",
+  "panel.fingers.header": "Dits",
+  "panel.mode.header": "Animació",
+  "panel.mode.keys": "Teclat",
+  "panel.mode.follow": "Segueix el dit",
+  "panel.mode.hint": "El mode Teclat canvia d'espai de treball igual que les dreceres. «Segueix el dit» arrossega l'espai de treball amb la lliscada i fa servir el lliscant de sensibilitat.",
+  "panel.invert.label": "Inverteix la direcció",
+  "panel.invert.description": "Lliscar a l'esquerra va a l'espai de treball anterior",
+  "panel.sensitivity.label": "Sensibilitat",
+  "panel.sensitivity.hint": "Només en mode «Segueix el dit».",
+  "panel.sensitivity.1": "Suau",
+  "panel.sensitivity.2": "Lleuger",
+  "panel.sensitivity.3": "Equilibrat",
+  "panel.sensitivity.4": "Ràpid",
+  "panel.sensitivity.5": "Ploma"
+}

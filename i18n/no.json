@@ -1,0 +1,23 @@
+{
+  "panel.title": "Gester for arbeidsområder",
+  "panel.status.on": "Sveip med %1 fingre · %2",
+  "panel.status.off": "Av",
+  "panel.enable": "Slå på bytte med sveip",
+  "panel.disable": "Slå av bytte med sveip",
+  "panel.enabled.label": "Bytte med sveip",
+  "panel.enabled.description": "Bytt arbeidsområde med et sveip på pekeplaten",
+  "panel.fingers.header": "Fingre",
+  "panel.mode.header": "Animasjon",
+  "panel.mode.keys": "Tastatur",
+  "panel.mode.follow": "Følg fingeren",
+  "panel.mode.hint": "Tastatur-modus bytter arbeidsområde akkurat som snarveistastene. „Følg fingeren” drar arbeidsområdet med sveipet og bruker følsomhetsglidebryteren.",
+  "panel.invert.label": "Vend retning",
+  "panel.invert.description": "Sveip til venstre går til forrige arbeidsområde",
+  "panel.sensitivity.label": "Følsomhet",
+  "panel.sensitivity.hint": "Brukes bare i modusen „Følg fingeren”.",
+  "panel.sensitivity.1": "Mildt",
+  "panel.sensitivity.2": "Lett",
+  "panel.sensitivity.3": "Balansert",
+  "panel.sensitivity.4": "Raskt",
+  "panel.sensitivity.5": "Fjærlett"
+}

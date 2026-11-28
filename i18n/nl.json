@@ -1,0 +1,23 @@
+{
+  "panel.title": "Werkblad-veeggebaren",
+  "panel.status.on": "Veg met %1 vingers · %2",
+  "panel.status.off": "Uit",
+  "panel.enable": "Veg-wisselen inschakelen",
+  "panel.disable": "Veg-wisselen uitschakelen",
+  "panel.enabled.label": "Veg-wisselen",
+  "panel.enabled.description": "Wissel van werkblad met een veeg op het touchpad",
+  "panel.fingers.header": "Vingers",
+  "panel.mode.header": "Animatie",
+  "panel.mode.keys": "Toetsenbord",
+  "panel.mode.follow": "Vinger volgen",
+  "panel.mode.hint": "De modus Toetsenbord wisselt van werkblad zoals de sneltoetsen. „Vinger volgen” sleept het werkblad mee met de veeg en gebruikt de gevoeligheidsschuif.",
+  "panel.invert.label": "Richting omdraaien",
+  "panel.invert.description": "Veeg naar links gaat naar het vorige werkblad",
+  "panel.sensitivity.label": "Gevoeligheid",
+  "panel.sensitivity.hint": "Alleen in de modus „Vinger volgen”.",
+  "panel.sensitivity.1": "Zacht",
+  "panel.sensitivity.2": "Licht",
+  "panel.sensitivity.3": "Gebalanceerd",
+  "panel.sensitivity.4": "Snel",
+  "panel.sensitivity.5": "Flinterlicht"
+}

@@ -1,0 +1,23 @@
+{
+  "panel.title": "ওয়ার্কস্পেস অঙ্গভঙ্গি",
+  "panel.status.on": "%1 আঙুলের সোয়াইপ · %2",
+  "panel.status.off": "বন্ধ",
+  "panel.enable": "সোয়াইপে পরিবর্তন চালু করুন",
+  "panel.disable": "সোয়াইপে পরিবর্তন বন্ধ করুন",
+  "panel.enabled.label": "সোয়াইপে পরিবর্তন",
+  "panel.enabled.description": "টাচপ্যাডে সোয়াইপ করে ওয়ার্কস্পেস পরিবর্তন করুন",
+  "panel.fingers.header": "আঙুল",
+  "panel.mode.header": "অ্যানিমেশন",
+  "panel.mode.keys": "কীবোর্ড",
+  "panel.mode.follow": "আঙুল অনুসরণ",
+  "panel.mode.hint": "কীবোর্ড মোড কীবোর্ড শর্টকাটের মতোই ওয়ার্কস্পেস বদলায়। “আঙুল অনুসরণ” মোড সোয়াইপের সাথে ওয়ার্কস্পেস টেনে নেয় এবং সংবেদনশীলতা স্লাইডার ব্যবহার করে।",
+  "panel.invert.label": "দিক উল্টান",
+  "panel.invert.description": "বাঁ দিকে সোয়াইপ করলে আগের ওয়ার্কস্পেসে যায়",
+  "panel.sensitivity.label": "সংবেদনশীলতা",
+  "panel.sensitivity.hint": "শুধু “আঙুল অনুসরণ” মোডে ব্যবহৃত হয়।",
+  "panel.sensitivity.1": "মৃদু",
+  "panel.sensitivity.2": "হলকা",
+  "panel.sensitivity.3": "ভারসাম্য",
+  "panel.sensitivity.4": "দ্রুত",
+  "panel.sensitivity.5": "খুব হলকা"
+}

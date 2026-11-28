@@ -1,0 +1,23 @@
+{
+  "panel.title": "Geste radnih površina",
+  "panel.status.on": "Povlačenje %1 prstima · %2",
+  "panel.status.off": "Isključeno",
+  "panel.enable": "Uključi prebacivanje povlačenjem",
+  "panel.disable": "Isključi prebacivanje povlačenjem",
+  "panel.enabled.label": "Prebacivanje povlačenjem",
+  "panel.enabled.description": "Mijenjajte radne površine povlačenjem po touchpadu",
+  "panel.fingers.header": "Prsti",
+  "panel.mode.header": "Animacija",
+  "panel.mode.keys": "Tipkovnica",
+  "panel.mode.follow": "Za prstom",
+  "panel.mode.hint": "Način Tipkovnica mijenja radnu površinu kao i tipke za prečace. „Za prstom“ vuče radnu površinu uz povlačenje i koristi klizač osjetljivosti.",
+  "panel.invert.label": "Obrni smjer",
+  "panel.invert.description": "Povlačenje ulijevo ide na prethodnu radnu površinu",
+  "panel.sensitivity.label": "Osjetljivost",
+  "panel.sensitivity.hint": "Koristi se samo u načinu „Za prstom“.",
+  "panel.sensitivity.1": "Nježno",
+  "panel.sensitivity.2": "Lagano",
+  "panel.sensitivity.3": "Uravnoteženo",
+  "panel.sensitivity.4": "Brzo",
+  "panel.sensitivity.5": "Perce"
+}

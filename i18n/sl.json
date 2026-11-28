@@ -1,0 +1,23 @@
+{
+  "panel.title": "Geste namizij",
+  "panel.status.on": "Podrskanje s %1 prsti · %2",
+  "panel.status.off": "Izključeno",
+  "panel.enable": "Omogoči prekladanje s podrskanjem",
+  "panel.disable": "Onemogoči prekladanje s podrskanjem",
+  "panel.enabled.label": "Prekladanje s podrskanjem",
+  "panel.enabled.description": "Zamenjujte namizja s podrskanjem po sledilni plošči",
+  "panel.fingers.header": "Prsti",
+  "panel.mode.header": "Animacija",
+  "panel.mode.keys": "Tipkovnica",
+  "panel.mode.follow": "Za prstom",
+  "panel.mode.hint": "Način Tipkovnica zamenja namizje enako kot tipke za bližnjice. „Za prstom“ vleče namizje s podrskanjem in uporablja drsnik občutljivosti.",
+  "panel.invert.label": "Obrni smer",
+  "panel.invert.description": "Podrskanje v levo gre na prejšnje namizje",
+  "panel.sensitivity.label": "Občutljivost",
+  "panel.sensitivity.hint": "Uporabljeno samo v načinu „Za prstom“.",
+  "panel.sensitivity.1": "Nežno",
+  "panel.sensitivity.2": "Lahko",
+  "panel.sensitivity.3": "Uravnoteženo",
+  "panel.sensitivity.4": "Hitro",
+  "panel.sensitivity.5": "Puh"
+}

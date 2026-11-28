@@ -1,0 +1,23 @@
+{
+  "panel.title": "Darbalaukio gestai",
+  "panel.status.on": "Braukimas %1 pirštais · %2",
+  "panel.status.off": "Išjungta",
+  "panel.enable": "Įjungti perjungimą braukiant",
+  "panel.disable": "Išjungti perjungimą braukiant",
+  "panel.enabled.label": "Perjungimas braukiant",
+  "panel.enabled.description": "Keiskite darbalaukius braukdami liečiamąjį paviršių",
+  "panel.fingers.header": "Pirštai",
+  "panel.mode.header": "Animacija",
+  "panel.mode.keys": "Klaviatūra",
+  "panel.mode.follow": "Už piršto",
+  "panel.mode.hint": "Klaviatūros režimas perjungia darbalaukį taip pat kaip spartieji klavišai. „Už piršto“ tempija darbalaukį kartu su braukimu ir naudoja jautrumo slankiklį.",
+  "panel.invert.label": "Apversti kryptį",
+  "panel.invert.description": "Braukimas į kairę perjungia į ankstesnį darbalaukį",
+  "panel.sensitivity.label": "Jautrumas",
+  "panel.sensitivity.hint": "Naudojamas tik „Už piršto“ režime.",
+  "panel.sensitivity.1": "Švelniai",
+  "panel.sensitivity.2": "Lengvai",
+  "panel.sensitivity.3": "Subalansuotai",
+  "panel.sensitivity.4": "Greitai",
+  "panel.sensitivity.5": "Plunksna"
+}

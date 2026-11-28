@@ -1,0 +1,23 @@
+{
+  "panel.title": "பணியிட சைகைகள்",
+  "panel.status.on": "%1 விரல் தேய்ப்பு · %2",
+  "panel.status.off": "அணைக்கப்பட்டது",
+  "panel.enable": "தேய்ப்பு மாற்றத்தை இயக்கு",
+  "panel.disable": "தேய்ப்பு மாற்றத்தை முடக்கு",
+  "panel.enabled.label": "தேய்ப்பு மாற்றம்",
+  "panel.enabled.description": "டச்பேடில் தேய்த்து பணியிடங்களை மாற்றவும்",
+  "panel.fingers.header": "விரல்கள்",
+  "panel.mode.header": "அசைவூட்டம்",
+  "panel.mode.keys": "விசைப்பலகை",
+  "panel.mode.follow": "விரலைப் பின்தொடர்",
+  "panel.mode.hint": "விசைப்பலகை முறை குறுக்கு விசைகளைப் போலவே பணியிடத்தை மாற்றுகிறது. “விரலைப் பின்தொடர்” முறை பணியிடத்தை தேய்ப்புடன் இழுக்கிறது, மேலும் உணர்திறன் சறுக்கியைப் பயன்படுத்துகிறது.",
+  "panel.invert.label": "திசையை மாற்று",
+  "panel.invert.description": "இடப்புறம் தேய்த்தால் முந்தைய பணியிடம் வரும்",
+  "panel.sensitivity.label": "உணர்திறன்",
+  "panel.sensitivity.hint": "“விரலைப் பின்தொடர்” முறையில் மட்டுமே பயன்படும்.",
+  "panel.sensitivity.1": "மெதுவாக",
+  "panel.sensitivity.2": "லேசாக",
+  "panel.sensitivity.3": "சமநிலை",
+  "panel.sensitivity.4": "விரைவாக",
+  "panel.sensitivity.5": "மிக லேசாக"
+}

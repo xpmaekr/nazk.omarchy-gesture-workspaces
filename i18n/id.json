@@ -1,0 +1,23 @@
+{
+  "panel.title": "Gestur Ruang Kerja",
+  "panel.status.on": "Geser %1 jari · %2",
+  "panel.status.off": "Mati",
+  "panel.enable": "Aktifkan perpindahan dengan geseran",
+  "panel.disable": "Matikan perpindahan dengan geseran",
+  "panel.enabled.label": "Perpindahan dengan geseran",
+  "panel.enabled.description": "Ganti ruang kerja dengan menggeser touchpad",
+  "panel.fingers.header": "Jari",
+  "panel.mode.header": "Animasi",
+  "panel.mode.keys": "Papan tik",
+  "panel.mode.follow": "Ikuti jari",
+  "panel.mode.hint": "Mode Papan tik mengganti ruang kerja seperti pintasan keyboard. “Ikuti jari” menyeret ruang kerja mengikuti geseran dan menggunakan penggeser sensitivitas.",
+  "panel.invert.label": "Balikkan arah",
+  "panel.invert.description": "Geser ke kiri pindah ke ruang kerja sebelumnya",
+  "panel.sensitivity.label": "Sensitivitas",
+  "panel.sensitivity.hint": "Hanya dipakai dalam mode “Ikuti jari”.",
+  "panel.sensitivity.1": "Lembut",
+  "panel.sensitivity.2": "Ringan",
+  "panel.sensitivity.3": "Seimbang",
+  "panel.sensitivity.4": "Cepat",
+  "panel.sensitivity.5": "Sangat ringan"
+}

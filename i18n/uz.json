@@ -1,0 +1,23 @@
+{
+  "panel.title": "Ish maydoni jestlari",
+  "panel.status.on": "%1 barmoq bilan suring · %2",
+  "panel.status.off": "Oʻchirilgan",
+  "panel.enable": "Surish bilan almashtirishni yoqish",
+  "panel.disable": "Surish bilan almashtirishni oʻchirish",
+  "panel.enabled.label": "Surish bilan almashtirish",
+  "panel.enabled.description": "Tachpad ustida surib ish maydonlarini almashtiring",
+  "panel.fingers.header": "Barmoqlar",
+  "panel.mode.header": "Animatsiya",
+  "panel.mode.keys": "Klaviatura",
+  "panel.mode.follow": "Barmoqni ergashtirish",
+  "panel.mode.hint": "Klaviatura rejimi ish maydonini klaviatura yorliqlari kabi almashtiradi. “Barmoqni ergashtirish” rejimi ish maydonini surish bilan birga tortadi va sezgirlik slayderidan foydalanadi.",
+  "panel.invert.label": "Yoʻnalishni almashtirish",
+  "panel.invert.description": "Chapga surish oldingi ish maydoniga oʻtadi",
+  "panel.sensitivity.label": "Sezgirlik",
+  "panel.sensitivity.hint": "Faqat “Barmoqni ergashtirish” rejimida ishlaydi.",
+  "panel.sensitivity.1": "Mayin",
+  "panel.sensitivity.2": "Yengil",
+  "panel.sensitivity.3": "Muvozanatli",
+  "panel.sensitivity.4": "Tez",
+  "panel.sensitivity.5": "Juda yengil"
+}

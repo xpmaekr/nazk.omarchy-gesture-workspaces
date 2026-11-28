@@ -1,0 +1,23 @@
+{
+  "panel.title": "Munkaterület-gesztusok",
+  "panel.status.on": "%1 ujjas lapozás · %2",
+  "panel.status.off": "Ki",
+  "panel.enable": "Lapozás bekapcsolása",
+  "panel.disable": "Lapozás kikapcsolása",
+  "panel.enabled.label": "Lapozás",
+  "panel.enabled.description": "Váltson munkaterületet az érintőtábla lapozásával",
+  "panel.fingers.header": "Ujjak",
+  "panel.mode.header": "Animáció",
+  "panel.mode.keys": "Billentyűzet",
+  "panel.mode.follow": "Ujjkövetés",
+  "panel.mode.hint": "A Billentyűzet mód ugyanúgy vált munkaterületet, mint a gyorsbillentyűk. Az „Ujjkövetés” az ujjaddal húzza a munkaterületet, és az érzékenység csúszkát használja.",
+  "panel.invert.label": "Irány megfordítása",
+  "panel.invert.description": "Balra lapozás az előző munkaterületre megy",
+  "panel.sensitivity.label": "Érzékenység",
+  "panel.sensitivity.hint": "Csak az „Ujjkövetés” módban használt.",
+  "panel.sensitivity.1": "Finoman",
+  "panel.sensitivity.2": "Könnyedén",
+  "panel.sensitivity.3": "Kiegyensúlyozottan",
+  "panel.sensitivity.4": "Gyorsan",
+  "panel.sensitivity.5": "Tollként"
+}

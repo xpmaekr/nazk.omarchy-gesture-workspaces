@@ -1,0 +1,23 @@
+{
+  "panel.title": "Ishara za Mazingira ya Kazi",
+  "panel.status.on": "Kusogeza na vidole %1 · %2",
+  "panel.status.off": "Imezimwa",
+  "panel.enable": "Washa kubadilisha kwa kusogeza",
+  "panel.disable": "Zima kubadilisha kwa kusogeza",
+  "panel.enabled.label": "Kubadilisha kwa kusogeza",
+  "panel.enabled.description": "Badilisha mazingira ya kazi kwa kusogeza kwenye touchpad",
+  "panel.fingers.header": "Vidole",
+  "panel.mode.header": "Mwendo",
+  "panel.mode.keys": "Kibodi",
+  "panel.mode.follow": "Fuata kidole",
+  "panel.mode.hint": "Hali ya Kibodi hubadilisha mazingira ya kazi kama njia za mkato. “Fuata kidole” hivuta mazingira ya kazi pamoja na kusogeza na hutumia kitelekezi cha unyeti.",
+  "panel.invert.label": "Geuza mwelekeo",
+  "panel.invert.description": "Kusogeza kushoto kwenda mazingira ya kazi yaliyotangulia",
+  "panel.sensitivity.label": "Unyeti",
+  "panel.sensitivity.hint": "Inatumika tu katika hali ya “Fuata kidole”.",
+  "panel.sensitivity.1": "Tulivu",
+  "panel.sensitivity.2": "Nyepesi",
+  "panel.sensitivity.3": "Uwiano",
+  "panel.sensitivity.4": "Haraka",
+  "panel.sensitivity.5": "Nyepesi sana"
+}

@@ -1,0 +1,23 @@
+{
+  "panel.title": "Гесте радних површина",
+  "panel.status.on": "Превлачење %1 прстима · %2",
+  "panel.status.off": "Искључено",
+  "panel.enable": "Укључи пребацивање превлачењем",
+  "panel.disable": "Искључи пребацивање превлачењем",
+  "panel.enabled.label": "Пребацивање превлачењем",
+  "panel.enabled.description": "Мењајте радне површине превлачењем по тачпаду",
+  "panel.fingers.header": "Прсти",
+  "panel.mode.header": "Анимација",
+  "panel.mode.keys": "Тастатура",
+  "panel.mode.follow": "За прстом",
+  "panel.mode.hint": "Режим Тастатура мења радну површину као и тастери за пречице. „За прстом“ вуче радну површину уз превлачење и користи клизач осетљивости.",
+  "panel.invert.label": "Обрни смер",
+  "panel.invert.description": "Превлачење улево иде на претходну радну површину",
+  "panel.sensitivity.label": "Осетљивост",
+  "panel.sensitivity.hint": "Користи се само у режиму „За прстом“.",
+  "panel.sensitivity.1": "Нежно",
+  "panel.sensitivity.2": "Лагано",
+  "panel.sensitivity.3": "Уравнотежено",
+  "panel.sensitivity.4": "Брзо",
+  "panel.sensitivity.5": "Перце"
+}

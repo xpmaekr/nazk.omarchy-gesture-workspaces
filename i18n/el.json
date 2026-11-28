@@ -1,0 +1,23 @@
+{
+  "panel.title": "Χειρονομίες χώρων εργασίας",
+  "panel.status.on": "Σάρωση με %1 δάχτυλα · %2",
+  "panel.status.off": "Ανενεργό",
+  "panel.enable": "Ενεργοποίηση εναλλαγής με σάρωση",
+  "panel.disable": "Απενεργοποίηση εναλλαγής με σάρωση",
+  "panel.enabled.label": "Εναλλαγή με σάρωση",
+  "panel.enabled.description": "Αλλάξτε χώρους εργασίας σαρώνοντας στην πινακίδα αφής",
+  "panel.fingers.header": "Δάχτυλα",
+  "panel.mode.header": "Κίνηση",
+  "panel.mode.keys": "Πληκτρολόγιο",
+  "panel.mode.follow": "Ακολούθηση δαχτύλου",
+  "panel.mode.hint": "Η λειτουργία Πληκτρολόγιο αλλάζει χώρο εργασίας όπως οι συντομεύσεις. Η «Ακολούθηση δαχτύλου» σύρει τον χώρο εργασίας με τη σάρωση και χρησιμοποιεί τον ρυθμιστή ευαισθησίας.",
+  "panel.invert.label": "Αντιστροφή κατεύθυνσης",
+  "panel.invert.description": "Σάρωση προς τα αριστερά πηγαίνει στον προηγούμενο χώρο εργασίας",
+  "panel.sensitivity.label": "Ευαισθησία",
+  "panel.sensitivity.hint": "Χρησιμοποιείται μόνο στη λειτουργία «Ακολούθηση δαχτύλου».",
+  "panel.sensitivity.1": "Απαλό",
+  "panel.sensitivity.2": "Ελαφρύ",
+  "panel.sensitivity.3": "Ισορροπημένο",
+  "panel.sensitivity.4": "Γρήγορο",
+  "panel.sensitivity.5": "Φτερό"
+}

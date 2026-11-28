@@ -1,0 +1,23 @@
+{
+  "panel.title": "Strøg mellem arbejdsborde",
+  "panel.status.on": "Strøg med %1 fingre · %2",
+  "panel.status.off": "Fra",
+  "panel.enable": "Slå skift med strøg til",
+  "panel.disable": "Slå skift med strøg fra",
+  "panel.enabled.label": "Skift med strøg",
+  "panel.enabled.description": "Skift arbejdsbord med et strøg på pegepladen",
+  "panel.fingers.header": "Fingre",
+  "panel.mode.header": "Animation",
+  "panel.mode.keys": "Tastatur",
+  "panel.mode.follow": "Følg fingeren",
+  "panel.mode.hint": "Tastatur-tilstanden skifter arbejdsbord ligesom genvejstasterne. „Følg fingeren” trækker arbejdsbordet med strøget og bruger følsomhedsskyderen.",
+  "panel.invert.label": "Vend retning",
+  "panel.invert.description": "Et strøg til venstre går til det forrige arbejdsbord",
+  "panel.sensitivity.label": "Følsomhed",
+  "panel.sensitivity.hint": "Bruges kun i tilstanden „Følg fingeren”.",
+  "panel.sensitivity.1": "Blødt",
+  "panel.sensitivity.2": "Let",
+  "panel.sensitivity.3": "Afbalanceret",
+  "panel.sensitivity.4": "Hurtigt",
+  "panel.sensitivity.5": "Fjerlet"
+}

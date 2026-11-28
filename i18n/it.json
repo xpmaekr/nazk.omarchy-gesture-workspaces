@@ -1,0 +1,23 @@
+{
+  "panel.title": "Spazi di lavoro gestuali",
+  "panel.status.on": "Scorrimento a %1 dita · %2",
+  "panel.status.off": "Spento",
+  "panel.enable": "Attiva il cambio mediante scorrimento",
+  "panel.disable": "Disattiva il cambio mediante scorrimento",
+  "panel.enabled.label": "Cambio mediante scorrimento",
+  "panel.enabled.description": "Cambia spazio di lavoro scorrendo sul touchpad",
+  "panel.fingers.header": "Dita",
+  "panel.mode.header": "Animazione",
+  "panel.mode.keys": "Tastiera",
+  "panel.mode.follow": "Segui il dito",
+  "panel.mode.hint": "La modalità Tastiera cambia spazio di lavoro come le scorciatoie da tastiera. «Segui il dito» trascina lo spazio di lavoro con lo scorrimento e usa il cursore di sensibilità.",
+  "panel.invert.label": "Inverti direzione",
+  "panel.invert.description": "Scorrere a sinistra va allo spazio di lavoro precedente",
+  "panel.sensitivity.label": "Sensibilità",
+  "panel.sensitivity.hint": "Usata solo in modalità «Segui il dito».",
+  "panel.sensitivity.1": "Delicato",
+  "panel.sensitivity.2": "Leggero",
+  "panel.sensitivity.3": "Equilibrato",
+  "panel.sensitivity.4": "Rapido",
+  "panel.sensitivity.5": "Piuma"
+}

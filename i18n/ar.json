@@ -1,0 +1,23 @@
+{
+  "panel.title": "إيماءات مساحات العمل",
+  "panel.status.on": "سحب بـ %1 أصابع · %2",
+  "panel.status.off": "مغلق",
+  "panel.enable": "تشغيل التبديل بالسحب",
+  "panel.disable": "إيقاف التبديل بالسحب",
+  "panel.enabled.label": "التبديل بالسحب",
+  "panel.enabled.description": "غيّر مساحات العمل بالسحب على لوحة اللمس",
+  "panel.fingers.header": "الأصابع",
+  "panel.mode.header": "الحركة",
+  "panel.mode.keys": "لوحة المفاتيح",
+  "panel.mode.follow": "اتبع الإصبع",
+  "panel.mode.hint": "يبدّل وضع لوحة المفاتيح مساحة العمل كما تفعل اختصارات لوحة المفاتيح. “اتبع الإصبع” يسحب مساحة العمل مع السحب ويستخدم منزلق الحساسية.",
+  "panel.invert.label": "عكس الاتجاه",
+  "panel.invert.description": "السحب لليسار ينتقل إلى مساحة العمل السابقة",
+  "panel.sensitivity.label": "الحساسية",
+  "panel.sensitivity.hint": "يُستخدم فقط في وضع “اتبع الإصبع”.",
+  "panel.sensitivity.1": "لطيف",
+  "panel.sensitivity.2": "خفيف",
+  "panel.sensitivity.3": "متوازن",
+  "panel.sensitivity.4": "سريع",
+  "panel.sensitivity.5": "خفيف جدًا"
+}

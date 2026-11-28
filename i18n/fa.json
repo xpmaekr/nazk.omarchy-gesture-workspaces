@@ -1,0 +1,23 @@
+{
+  "panel.title": "اشاره‌های فضای کاری",
+  "panel.status.on": "کشیدن با %1 انگشت · %2",
+  "panel.status.off": "خاموش",
+  "panel.enable": "فعال‌سازی جابه‌جایی با کشیدن",
+  "panel.disable": "غیرفعال‌سازی جابه‌جایی با کشیدن",
+  "panel.enabled.label": "جابه‌جایی با کشیدن",
+  "panel.enabled.description": "تغییر فضای کاری با کشیدن روی تاچ‌پد",
+  "panel.fingers.header": "انگشتان",
+  "panel.mode.header": "پویانمایی",
+  "panel.mode.keys": "صفحه‌کلید",
+  "panel.mode.follow": "دنبال انگشت",
+  "panel.mode.hint": "حالت صفحه‌کلید فضا را مثل کلیدهای میان‌بر عوض می‌کند. «دنبال انگشت» فضا را همراه کشیدن می‌کشد و از لغزنده حساسیت استفاده می‌کند.",
+  "panel.invert.label": "برعکس کردن جهت",
+  "panel.invert.description": "کشیدن به چپ به فضای کاری قبلی می‌رود",
+  "panel.sensitivity.label": "حساسیت",
+  "panel.sensitivity.hint": "فقط در حالت «دنبال انگشت» استفاده می‌شود.",
+  "panel.sensitivity.1": "آرام",
+  "panel.sensitivity.2": "سبک",
+  "panel.sensitivity.3": "متعادل",
+  "panel.sensitivity.4": "سریع",
+  "panel.sensitivity.5": "خیلی سبک"
+}

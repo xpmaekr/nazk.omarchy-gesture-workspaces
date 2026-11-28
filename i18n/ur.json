@@ -1,0 +1,23 @@
+{
+  "panel.title": "ورک اسپیس اشارے",
+  "panel.status.on": "%1 انگلیوں کا سوائپ · %2",
+  "panel.status.off": "بند",
+  "panel.enable": "سوائپ سے تبدیلی آن کریں",
+  "panel.disable": "سوائپ سے تبدیلی آف کریں",
+  "panel.enabled.label": "سوائپ سے تبدیلی",
+  "panel.enabled.description": "ٹچ پیڈ پر سوائپ کر کے ورک اسپیس بدلیں",
+  "panel.fingers.header": "انگلیاں",
+  "panel.mode.header": "اینیمشن",
+  "panel.mode.keys": "کی بورڈ",
+  "panel.mode.follow": "انگلی کے پیچھے",
+  "panel.mode.hint": "کی بورڈ موڈ ورک اسپیس کو کی بورڈ شارٹ کٹ کی طرح بدلتا ہے۔ ”انگلی کے پیچھے“ موڈ سوائپ کے ساتھ ورک اسپیس کو کھینچتا ہے اور حساسیت سلائڈر استعمال کرتا ہے۔",
+  "panel.invert.label": "سمت پلٹیں",
+  "panel.invert.description": "بائیں سوائپ پچھلے ورک اسپیس پر جاتا ہے",
+  "panel.sensitivity.label": "حساسیت",
+  "panel.sensitivity.hint": "صرف ”انگلی کے پیچھے“ موڈ میں استعمال ہوتا ہے۔",
+  "panel.sensitivity.1": "آہستہ",
+  "panel.sensitivity.2": "ہلکا",
+  "panel.sensitivity.3": "متوازن",
+  "panel.sensitivity.4": "تیز",
+  "panel.sensitivity.5": "بہت ہلکا"
+}

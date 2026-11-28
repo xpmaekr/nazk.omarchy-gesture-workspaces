@@ -1,0 +1,23 @@
+{
+  "panel.title": "제스처 작업 공간",
+  "panel.status.on": "손가락 %1개 스와이프 · %2",
+  "panel.status.off": "꾴음",
+  "panel.enable": "스와이프 전환 켬기",
+  "panel.disable": "스와이프 전환 끄기",
+  "panel.enabled.label": "스와이프 전환",
+  "panel.enabled.description": "터치패드를 스와이프해서 작업 공간 전환",
+  "panel.fingers.header": "손가락",
+  "panel.mode.header": "애니메이션",
+  "panel.mode.keys": "키보드",
+  "panel.mode.follow": "손가락 따라가기",
+  "panel.mode.hint": "키보드 모드는 키보드 단축키와 같은 방식으로 작업 공간을 전환합니다. “손가락 따라가기” 모드는 스와이프에 따라 작업 공간을 끈기며 감도 슬라이더를 사용합니다.",
+  "panel.invert.label": "방향 반전",
+  "panel.invert.description": "왼쪽으로 스와이프하면 이전 작업 공간으로 이동",
+  "panel.sensitivity.label": "감도",
+  "panel.sensitivity.hint": "“손가락 따라가기” 모드에서만 사용됩니다.",
+  "panel.sensitivity.1": "부드럽게",
+  "panel.sensitivity.2": "가볍게",
+  "panel.sensitivity.3": "균형",
+  "panel.sensitivity.4": "빠르게",
+  "panel.sensitivity.5": "아주 가볍게"
+}

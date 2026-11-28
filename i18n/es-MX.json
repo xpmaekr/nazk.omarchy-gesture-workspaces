@@ -1,0 +1,23 @@
+{
+  "panel.title": "Escritorios gestuales",
+  "panel.status.on": "Deslizamiento con %1 dedos · %2",
+  "panel.status.off": "Apagado",
+  "panel.enable": "Activar cambio por deslizamiento",
+  "panel.disable": "Desactivar cambio por deslizamiento",
+  "panel.enabled.label": "Cambio por deslizamiento",
+  "panel.enabled.description": "Cambiar de escritorio deslizando en el touchpad",
+  "panel.fingers.header": "Dedos",
+  "panel.mode.header": "Animación",
+  "panel.mode.keys": "Teclado",
+  "panel.mode.follow": "Seguir el dedo",
+  "panel.mode.hint": "El modo Teclado cambia de escritorio igual que los atajos de teclado. “Seguir el dedo” arrastra el escritorio con el deslizamiento y usa el control de sensibilidad.",
+  "panel.invert.label": "Invertir dirección",
+  "panel.invert.description": "Deslizar a la izquierda va al escritorio anterior",
+  "panel.sensitivity.label": "Sensibilidad",
+  "panel.sensitivity.hint": "Solo se usa en el modo “Seguir el dedo”.",
+  "panel.sensitivity.1": "Suave",
+  "panel.sensitivity.2": "Ligero",
+  "panel.sensitivity.3": "Equilibrado",
+  "panel.sensitivity.4": "Rápido",
+  "panel.sensitivity.5": "Pluma"
+}

@@ -1,0 +1,23 @@
+{
+  "panel.title": "ジェスチャーでワークスペース",
+  "panel.status.on": "%1 本指のスワイプ · %2",
+  "panel.status.off": "オフ",
+  "panel.enable": "スワイプ切り替えを有効にする",
+  "panel.disable": "スワイプ切り替えを無効にする",
+  "panel.enabled.label": "スワイプ切り替え",
+  "panel.enabled.description": "タッチパッドをスワイプしてワークスペースを切り替え",
+  "panel.fingers.header": "指の数",
+  "panel.mode.header": "アニメーション",
+  "panel.mode.keys": "キーボード",
+  "panel.mode.follow": "指に追従",
+  "panel.mode.hint": "「キーボード」モードはキーボードショートカットと同じ方法でワークスペースを切り替えます。「指に追従」モードはスワイプに合わせてワークスペースをドラッグし、感度スライダーを使用します。",
+  "panel.invert.label": "方向を反転",
+  "panel.invert.description": "左にスワイプすると前のワークスペースへ",
+  "panel.sensitivity.label": "感度",
+  "panel.sensitivity.hint": "「指に追従」モードでのみ使用されます。",
+  "panel.sensitivity.1": "ゆるやか",
+  "panel.sensitivity.2": "軽め",
+  "panel.sensitivity.3": "バランス",
+  "panel.sensitivity.4": "速め",
+  "panel.sensitivity.5": "非常に軽い"
+}

@@ -1,0 +1,23 @@
+{
+  "panel.title": "Töölaudade viiped",
+  "panel.status.on": "Pühkimine %1 sõrmega · %2",
+  "panel.status.off": "Väljas",
+  "panel.enable": "Luba pühkimisega lülitumine",
+  "panel.disable": "Keela pühkimisega lülitumine",
+  "panel.enabled.label": "Lülitumine pühkimisega",
+  "panel.enabled.description": "Vaheta töölaudu pühkides puutepadjal",
+  "panel.fingers.header": "Sõrmed",
+  "panel.mode.header": "Animatsioon",
+  "panel.mode.keys": "Klaviatuur",
+  "panel.mode.follow": "Jälgi sõrme",
+  "panel.mode.hint": "Klaviatuuri režiim vahetab töölaudu nagu kiirklahvid. „Jälgi sõrme” lohistab töölauda pühkimise kaasas ja kasutab tundlikkuse liugurit.",
+  "panel.invert.label": "Pööra suund",
+  "panel.invert.description": "Pühkimine vasakule läheb eelmisele töölauale",
+  "panel.sensitivity.label": "Tundlikkus",
+  "panel.sensitivity.hint": "Kasutatakse ainult režiimis „Jälgi sõrme”.",
+  "panel.sensitivity.1": "Õrnalt",
+  "panel.sensitivity.2": "Kergelt",
+  "panel.sensitivity.3": "Tasakaalus",
+  "panel.sensitivity.4": "Kiiresti",
+  "panel.sensitivity.5": "Väga kergelt"
+}

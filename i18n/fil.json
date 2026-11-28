@@ -1,0 +1,23 @@
+{
+  "panel.title": "Mga Gesture ng Workspace",
+  "panel.status.on": "Swipe gamit ang %1 daliri · %2",
+  "panel.status.off": "Naka-off",
+  "panel.enable": "I-enable ang pag-switch gamit ang swipe",
+  "panel.disable": "I-disable ang pag-switch gamit ang swipe",
+  "panel.enabled.label": "Pag-switch gamit ang swipe",
+  "panel.enabled.description": "Palitan ang workspace sa pamamagitan ng pag-swipe sa touchpad",
+  "panel.fingers.header": "Mga daliri",
+  "panel.mode.header": "Animation",
+  "panel.mode.keys": "Keyboard",
+  "panel.mode.follow": "Sundan ang daliri",
+  "panel.mode.hint": "Sa Keyboard mode, nagpalit ang workspace na parang keyboard shortcuts. Ang “Sundan ang daliri” hinahatak ang workspace kasama ang swipe at gumagamit ng sensitivity slider.",
+  "panel.invert.label": "Baliktarin ang direksyon",
+  "panel.invert.description": "Ang swipe pakaliwa pupunta sa dating workspace",
+  "panel.sensitivity.label": "Sensitivity",
+  "panel.sensitivity.hint": "Ginagamit lang sa “Sundan ang daliri” mode.",
+  "panel.sensitivity.1": "Banayad",
+  "panel.sensitivity.2": "Magaan",
+  "panel.sensitivity.3": "Balanse",
+  "panel.sensitivity.4": "Mabilis",
+  "panel.sensitivity.5": "Napakagaan"
+}

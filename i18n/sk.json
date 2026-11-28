@@ -1,0 +1,23 @@
+{
+  "panel.title": "Gesty pracovných plôch",
+  "panel.status.on": "Švih %1 prstami · %2",
+  "panel.status.off": "Vypnuté",
+  "panel.enable": "Zapnúť prepínanie švihom",
+  "panel.disable": "Vypnúť prepínanie švihom",
+  "panel.enabled.label": "Prepínanie švihom",
+  "panel.enabled.description": "Meniť pracovné plochy švihom po touchpade",
+  "panel.fingers.header": "Prsty",
+  "panel.mode.header": "Animácia",
+  "panel.mode.keys": "Klávesnica",
+  "panel.mode.follow": "Za prstom",
+  "panel.mode.hint": "Režim Klávesnica prepne plochu rovnako ako klávesové skratky. „Za prstom“ ťahá plochu so švihom a používa posuvník citlivosti.",
+  "panel.invert.label": "Obrátiť smer",
+  "panel.invert.description": "Švih doľava ide na predchádzajúcu plochu",
+  "panel.sensitivity.label": "Citlivosť",
+  "panel.sensitivity.hint": "Používa sa len v režime „Za prstom“.",
+  "panel.sensitivity.1": "Jemne",
+  "panel.sensitivity.2": "Ľahko",
+  "panel.sensitivity.3": "Vyvážene",
+  "panel.sensitivity.4": "Rýchlo",
+  "panel.sensitivity.5": "Pierko"
+}

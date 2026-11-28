@@ -1,0 +1,23 @@
+{
+  "panel.title": "手勢切換工作區",
+  "panel.status.on": "%1 指輕掃 · %2",
+  "panel.status.off": "已關閉",
+  "panel.enable": "啟用輕掃切換",
+  "panel.disable": "停用輕掃切換",
+  "panel.enabled.label": "輕掃切換",
+  "panel.enabled.description": "在觸控板上輕掃即可切換工作區",
+  "panel.fingers.header": "手指數",
+  "panel.mode.header": "動畫",
+  "panel.mode.keys": "鍵盤",
+  "panel.mode.follow": "跟隨手指",
+  "panel.mode.hint": "「鍵盤」模式與鍵盤快速鍵以同樣方式切換工作區。「跟隨手指」模式讓工作區跟著輕掃拖動，並使用敏感度滑桿。",
+  "panel.invert.label": "反轉方向",
+  "panel.invert.description": "向左輕掃切換到上一個工作區",
+  "panel.sensitivity.label": "敏感度",
+  "panel.sensitivity.hint": "僅在「跟隨手指」模式下使用。",
+  "panel.sensitivity.1": "輕柔",
+  "panel.sensitivity.2": "輕快",
+  "panel.sensitivity.3": "均衡",
+  "panel.sensitivity.4": "迅速",
+  "panel.sensitivity.5": "極輕"
+}

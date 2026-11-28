@@ -1,0 +1,23 @@
+{
+  "panel.title": "Työtila-eleet",
+  "panel.status.on": "%1 sormen pyyhkäisy · %2",
+  "panel.status.off": "Pois",
+  "panel.enable": "Ota pyyhkäisyvaihto käyttöön",
+  "panel.disable": "Poista pyyhkäisyvaihto käytöstä",
+  "panel.enabled.label": "Pyyhkäisyvaihto",
+  "panel.enabled.description": "Vaihda työtilaa pyyhkäisemällä kosketuslevyllä",
+  "panel.fingers.header": "Sormet",
+  "panel.mode.header": "Animaatio",
+  "panel.mode.keys": "Näppäimistö",
+  "panel.mode.follow": "Seuraa sormea",
+  "panel.mode.hint": "Näppäimistötila vaihtaa työtilaa samoin kuin pikanäppäimet. ”Seuraa sormea” vetää työtilaa pyyhkäisyn mukana ja käyttää herkkyysliukusäädintä.",
+  "panel.invert.label": "Käännä suunta",
+  "panel.invert.description": "Pyyhkäisy vasemmalle siirtyy edelliseen työtilaan",
+  "panel.sensitivity.label": "Herkkyys",
+  "panel.sensitivity.hint": "Käytetään vain ”Seuraa sormea” -tilassa.",
+  "panel.sensitivity.1": "Hellä",
+  "panel.sensitivity.2": "Kevyt",
+  "panel.sensitivity.3": "Tasapainoinen",
+  "panel.sensitivity.4": "Nopea",
+  "panel.sensitivity.5": "Höyhen"
+}

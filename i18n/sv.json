@@ -1,0 +1,23 @@
+{
+  "panel.title": "Gester för arbetsytor",
+  "panel.status.on": "Svep med %1 fingrar · %2",
+  "panel.status.off": "Av",
+  "panel.enable": "Aktivera byte med svep",
+  "panel.disable": "Inaktivera byte med svep",
+  "panel.enabled.label": "Byte med svep",
+  "panel.enabled.description": "Byt arbetsyta med ett svep på pekplattan",
+  "panel.fingers.header": "Fingrar",
+  "panel.mode.header": "Animation",
+  "panel.mode.keys": "Tangentbord",
+  "panel.mode.follow": "Följ fingret",
+  "panel.mode.hint": "Tangentbordsläget byter arbetsyta precis som snabbtangenterna. ”Följ fingret” drar arbetsytan med svepet och använder känslighetsreglaget.",
+  "panel.invert.label": "Invertera riktning",
+  "panel.invert.description": "Ett svep åt vänster går till föregående arbetsyta",
+  "panel.sensitivity.label": "Känslighet",
+  "panel.sensitivity.hint": "Används bara i läget ”Följ fingret”.",
+  "panel.sensitivity.1": "Milt",
+  "panel.sensitivity.2": "Lätt",
+  "panel.sensitivity.3": "Balanserat",
+  "panel.sensitivity.4": "Snabbt",
+  "panel.sensitivity.5": "Fjäderlätt"
+}

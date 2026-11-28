@@ -1,0 +1,23 @@
+{
+  "panel.title": "වැඩතල ඉංගිත",
+  "panel.status.on": "%1 ඇඟිලි ස්වයිප් · %2",
+  "panel.status.off": "නිවා ඇත",
+  "panel.enable": "ස්වයිප් මාරුව සක්‍රීය කරන්න",
+  "panel.disable": "ස්වයිප් මාරුව අක්‍රීය කරන්න",
+  "panel.enabled.label": "ස්වයිප් මාරුව",
+  "panel.enabled.description": "ටච්පෑඩ් එකේ ස්වයිප් කරමින් වැඩතල මාරු කරන්න",
+  "panel.fingers.header": "ඇඟිලි",
+  "panel.mode.header": "සජීවීකරණය",
+  "panel.mode.keys": "යතුරුපුවරුව",
+  "panel.mode.follow": "ඇඟිල්ල අනුගමනය",
+  "panel.mode.hint": "යතුරුපුවරු ප්‍රකාරය වැඩතලය මාරු කරන්නේ යතුරු කෙටිමං මෙන්නම ය. “ඇඟිල්ල අනුගමනය” ප්‍රකාරයේදී වැඩතලය ස්වයිප් එක සමඟ ඇදේ නම් සංවේදීතා ස්ලයිඩරය භාවිත වේ.",
+  "panel.invert.label": "දිශාව මාරු කරන්න",
+  "panel.invert.description": "වමට ස්වයිප් කිරීමෙන් කලින් වැඩතලයට යයි",
+  "panel.sensitivity.label": "සංවේදීතාව",
+  "panel.sensitivity.hint": "“ඇඟිල්ල අනුගමනය” ප්‍රකාරයේදී පමණක් භාවිත වේ.",
+  "panel.sensitivity.1": "ම්‍රදු",
+  "panel.sensitivity.2": "සැහැල්ලු",
+  "panel.sensitivity.3": "සමබර",
+  "panel.sensitivity.4": "වේගවත්",
+  "panel.sensitivity.5": "ඉතා සැහැල්ලු"
+}
