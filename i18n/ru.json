@@ -1,0 +1,23 @@
+{
+  "panel.title": "Жесты рабочих столов",
+  "panel.status.on": "Свайп %1 пальцами · %2",
+  "panel.status.off": "Выключено",
+  "panel.enable": "Включить переключение свайпом",
+  "panel.disable": "Выключить переключение свайпом",
+  "panel.enabled.label": "Переключение свайпом",
+  "panel.enabled.description": "Менять рабочие столы свайпом по тачпаду",
+  "panel.fingers.header": "Пальцы",
+  "panel.mode.header": "Анимация",
+  "panel.mode.keys": "Как клавиатура",
+  "panel.mode.follow": "За пальцем",
+  "panel.mode.hint": "Режим «Как клавиатура» переключает стол так же, как горячие клавиши. «За пальцем» тянет стол за свайпом и использует ползунок чувствительности.",
+  "panel.invert.label": "Инвертировать направление",
+  "panel.invert.description": "Свайп влево ведёт на предыдущий стол",
+  "panel.sensitivity.label": "Чувствительность",
+  "panel.sensitivity.hint": "Работает только в режиме «За пальцем».",
+  "panel.sensitivity.1": "Плавно",
+  "panel.sensitivity.2": "Легко",
+  "panel.sensitivity.3": "Баланс",
+  "panel.sensitivity.4": "Быстро",
+  "panel.sensitivity.5": "Пушинка"
+}

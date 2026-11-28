@@ -1,0 +1,23 @@
+{
+  "panel.title": "Gesture Workspaces",
+  "panel.status.on": "%1-finger swipe · %2",
+  "panel.status.off": "Off",
+  "panel.enable": "Enable swipe switching",
+  "panel.disable": "Disable swipe switching",
+  "panel.enabled.label": "Swipe switching",
+  "panel.enabled.description": "Change workspaces with a touchpad swipe",
+  "panel.fingers.header": "Fingers",
+  "panel.mode.header": "Animation",
+  "panel.mode.keys": "Keyboard",
+  "panel.mode.follow": "Follow finger",
+  "panel.mode.hint": "Keyboard mode runs the same workspace switch as the key bindings. Follow finger drags the workspace with the swipe and uses the sensitivity slider.",
+  "panel.invert.label": "Invert direction",
+  "panel.invert.description": "Swipe left goes to the previous workspace",
+  "panel.sensitivity.label": "Sensitivity",
+  "panel.sensitivity.hint": "Only used in “Follow finger” mode.",
+  "panel.sensitivity.1": "Gentle",
+  "panel.sensitivity.2": "Light",
+  "panel.sensitivity.3": "Balanced",
+  "panel.sensitivity.4": "Quick",
+  "panel.sensitivity.5": "Feather"
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "xpmaekr.gesture-workspaces",
+  "name": "Gesture Workspaces",
+  "version": "1.0.0",
+  "author": "xpmaekr",
+  "description": "Switch workspaces with a three- or four-finger touchpad swipe, using the same animation as the keyboard shortcuts.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Gesture Workspaces",
+    "description": "Touchpad swipe between workspaces",
+    "category": "Input",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
