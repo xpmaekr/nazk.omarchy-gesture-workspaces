@@ -15,8 +15,8 @@ import "Model.js" as Model
 // reload never opens or executes anything it did not write itself.
 Panel {
   id: root
-  moduleName: "xpmaekr.gesture-workspaces"
-  ipcTarget: "xpmaekr.gesture-workspaces"
+  moduleName: "nazk.gesture-workspaces"
+  ipcTarget: "nazk.gesture-workspaces"
   manageIpc: false
 
   Commons.Translations {
@@ -173,7 +173,7 @@ Panel {
 
   // ---- IPC ----
   IpcHandler {
-    target: "xpmaekr.gesture-workspaces"
+    target: "nazk.gesture-workspaces"
 
     function open() { root.open() }
     function close() { root.close() }

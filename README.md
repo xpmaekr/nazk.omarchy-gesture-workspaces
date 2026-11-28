@@ -21,7 +21,7 @@ lets you change it without editing files:
 ## Install
 
 ```bash
-omarchy plugin add https://github.com/xpmaekr/omarchy-gesture-workspaces --enable
+omarchy plugin add https://github.com/nazk/omarchy-gesture-workspaces --enable
 ```
 
 Then remove any manual workspace gesture from `~/.config/hypr/input.lua`, so the
@@ -66,7 +66,7 @@ languages ship as flat catalogs in `i18n/` and switch live, no restart needed.
 ## Uninstall
 
 ```bash
-omarchy plugin remove xpmaekr.gesture-workspaces
+omarchy plugin remove nazk.gesture-workspaces
 rm -f ~/.local/state/omarchy/toggles/hypr/gesture-workspaces.lua
 hyprctl reload
 ```
